@@ -1,1 +1,1 @@
-ECHO est† ativado.
+Uma ideia simples, somente para monitorar todas as conex√µes externas da maquina.
